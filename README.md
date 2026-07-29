@@ -106,6 +106,6 @@ Publish to the Google Play Store
 Contributions, issues, and feature requests are welcome! Feel free to open an issue or submit a pull request.
 ---
 👤 Author
-Mukul Jindal
+**Mukul Jindal**
 Built as a beginner-friendly React Native + Expo learning project.
 GitHub: @mukuljindal161-cmd
